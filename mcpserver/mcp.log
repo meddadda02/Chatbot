@@ -1,0 +1,81 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -----------------------< org.example:mcpserver >------------------------
+[INFO] Building mcpserver 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.4.1:run (default-cli) > test-compile @ mcpserver >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ mcpserver ---
+[INFO] Copying 1 resource from src/main/resources to target/classes
+[INFO] Copying 0 resource from src/main/resources to target/classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ mcpserver ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ mcpserver ---
+[INFO] skip non existing resourceDirectory /Users/mohammed/Desktop/5eme annee/microsservice/mcpserver/src/test/resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ mcpserver ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.4.1:run (default-cli) < test-compile @ mcpserver <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.4.1:run (default-cli) @ mcpserver ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.4.1)
+
+2025-12-29T16:22:54.406+01:00  INFO 10586 --- [mcpserver] [           main] o.e.mcpserver.McpserverApplication       : Starting McpserverApplication using Java 24.0.1 with PID 10586 (/Users/mohammed/Desktop/5eme annee/microsservice/mcpserver/target/classes started by mohammed in /Users/mohammed/Desktop/5eme annee/microsservice/mcpserver)
+2025-12-29T16:22:54.408+01:00  INFO 10586 --- [mcpserver] [           main] o.e.mcpserver.McpserverApplication       : No active profile set, falling back to 1 default profile: "default"
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by org.apache.tomcat.jni.Library in an unnamed module (file:/Users/mohammed/.m2/repository/org/apache/tomcat/embed/tomcat-embed-core/10.1.34/tomcat-embed-core-10.1.34.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+2025-12-29T16:22:55.204+01:00  INFO 10586 --- [mcpserver] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2025-12-29T16:22:55.217+01:00  INFO 10586 --- [mcpserver] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2025-12-29T16:22:55.218+01:00  INFO 10586 --- [mcpserver] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.34]
+2025-12-29T16:22:55.269+01:00  INFO 10586 --- [mcpserver] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2025-12-29T16:22:55.269+01:00  INFO 10586 --- [mcpserver] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 810 ms
+2025-12-29T16:22:55.853+01:00  INFO 10586 --- [mcpserver] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable tools capabilities, notification: true
+2025-12-29T16:22:55.855+01:00  INFO 10586 --- [mcpserver] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Registered tools: 2
+2025-12-29T16:22:55.855+01:00  INFO 10586 --- [mcpserver] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable resources capabilities, notification: true
+2025-12-29T16:22:55.855+01:00  INFO 10586 --- [mcpserver] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable prompts capabilities, notification: true
+2025-12-29T16:22:55.856+01:00  INFO 10586 --- [mcpserver] [           main] o.s.a.m.s.a.McpServerAutoConfiguration   : Enable completions capabilities
+2025-12-29T16:22:55.964+01:00  INFO 10586 --- [mcpserver] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2025-12-29T16:22:55.981+01:00  INFO 10586 --- [mcpserver] [           main] o.e.mcpserver.McpserverApplication       : Started McpserverApplication in 1.947 seconds (process running for 2.24)
+2025-12-29T16:23:14.143+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-12-29T16:23:14.143+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-12-29T16:23:14.144+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2025-12-29T16:23:14.336+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-2] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:25:09.118+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-7] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:26:51.023+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-3] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:28:28.276+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-8] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:28:48.018+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-3] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:29:26.460+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-8] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:30:01.424+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-3] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:31:02.786+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-8] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+2025-12-29T16:41:19.973+01:00  INFO 10586 --- [mcpserver] [nio-8081-exec-3] i.m.server.McpAsyncServer                : Client initialize request - Protocol: 2024-11-05, Capabilities: ClientCapabilities[experimental=null, roots=null, sampling=null, elicitation=null], Info: Implementation[name=Java SDK MCP Client, title=null, version=1.0.0]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  18:59 min
+[INFO] Finished at: 2025-12-29T16:41:51+01:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.4.1:run (default-cli) on project mcpserver: Process terminated with exit code: 137 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
